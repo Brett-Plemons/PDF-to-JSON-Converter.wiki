@@ -18,8 +18,9 @@ On Windows:
 * Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py) to a folder on your computer. Open a command prompt window and navigate to the folder containing get-pip.py. Then run `python get-pip.py`. This will install `pip`.
 * Verify a successful installation by opening a command prompt window and navigating to your Python installation's script directory (default is `C:\Python27\Scripts`). Type `pip freeze` from this location to launch the Python interpreter.
 * `pip freeze` displays the version number of all modules installed in your Python non-standard library; On a fresh install, pip freeze probably won't have much info to show but we're more interested in any errors that might pop up here than the actual content. However, if you have Anaconda it will include all Anaconda packages.
-
+</br>
 On Linux:
+</br>
 Debian/Ubuntu:
 ```
 sudo apt-get install python3-pip
