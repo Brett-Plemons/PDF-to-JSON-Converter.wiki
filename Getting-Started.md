@@ -22,6 +22,7 @@ On Windows:
 On Linux:
 </br>
 Debian/Ubuntu:
+
 ```
 sudo apt-get install python3-pip
 ```
@@ -48,8 +49,10 @@ pip install pypdf2 textract
 The last thing is installing Tesseract OCR from Google which on some OS you cannot do from terminal/cmd prompt/powershell.
 </br>
 For Windows go [here](https://github.com/tesseract-ocr/tesseract/wiki#windows) for install instructions
+
 </br>
 Ubuntu/Debian:
+
 ```
 sudo apt-get install tesseract-ocr
 sudo apt install libtesseract-dev
